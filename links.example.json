@@ -1,0 +1,7 @@
+{
+  "sessions": {
+    "session-<会话ID>": [
+      { "label": "示例站", "url": "https://example.com/", "type": "web" }
+    ]
+  }
+}
