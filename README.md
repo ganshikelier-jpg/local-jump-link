@@ -1,4 +1,6 @@
 # local-jump-link
+[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-blue)](https://github.com/the-shop/mitnc/blob/main/LICENSE)
+
 
 dsh-go 手机 App 的「去链接」小插件：按当前会话保存一组常用链接，在输入框上方一键打开。
 
