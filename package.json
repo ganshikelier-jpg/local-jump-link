@@ -4,16 +4,44 @@
   "private": true,
   "type": "module",
   "main": "lib/index.js",
-  "dsh": { "bundle": { "patch": "./cordis.patch.yml" } },
-  "engines": { "dsh": ">=0.2.1-rc.2 <0.4.0-0" },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  },
+  "engines": {
+    "dsh": ">=0.2.1-rc.2 <0.4.0-0"
+  },
   "dshGo": {
     "v": 1,
     "title": "去链接",
     "icon": "link",
     "contributes": {
-      "composer.actions": [{ "id": "go-link", "label": "去链接", "icon": "link" }],
-      "composer.strip": [{ "id": "link-label", "icon": "link" }],
-      "panels": [{ "id": "link-list", "title": "选择链接", "icon": "link", "presentation": "sheet", "placement": ["chat.panel"] }]
+      "composer.actions": [
+        {
+          "id": "go-link",
+          "label": "去链接",
+          "icon": "link"
+        }
+      ],
+      "composer.strip": [
+        {
+          "id": "link-label",
+          "icon": "link"
+        }
+      ],
+      "panels": [
+        {
+          "id": "link-list",
+          "title": "选择链接",
+          "icon": "link",
+          "presentation": "sheet",
+          "placement": [
+            "chat.panel"
+          ]
+        }
+      ]
     }
-  }
+  },
+  "license": "SEE LICENSE IN LICENSE"
 }
